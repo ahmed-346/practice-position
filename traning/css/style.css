@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Alegreya Sans", sans-serif;
+}
+
+span {
+    display: inline-block;
+}
+
+h1 , h2 , h3 , h4 , h5 , h6 {
+    font-family: "Alegreya", serif;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+}
+
+.clr {
+    clear: both;
+}
+
+.margin-bottom {
+    margin-bottom:90px;
+}
+
+.margin-top {
+    margin-top: 150px;
+}
+
+.container  {
+    width: 70%;
+    margin: auto;
+}
+
+.main-image {
+    background-image: url(../images/drew-coffman-1872.jpg);
+    height: 830px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    margin-bottom: 90px;
+}
+
+.main-text {
+    text-align: center;
+    margin-top: 250px;
+    color: white;
+}
+
+.main-text p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.86; 
+    margin-bottom: 5px;
+}
+
+.main-text h1 {
+    font-size: 76px;
+    font-weight: 400;
+    margin-bottom: 18px;
+}
+
+.main-para-2 {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.86; 
+    margin-bottom: 15px;
+
+}
+
+.btn {
+    background-color: rgb(142, 119, 84);
+    color: white;
+    border: solid rgb(142, 119, 84) 2px;
+    padding: 18px 25px;
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+ .btn-2 {
+    background-color: transparent;
+    border: white 2px solid;
+}
+
+.about-us-image {
+    float:left;
+    width: 45%;
+    padding-right: 20px;
+}
+
+.about-us-text {
+    float:left;
+    width: 50%; 
+    margin-top: 50px;
+    margin-left: 40px;
+    padding:20px 15px;
+}
+
+.about-us-text h2 {
+    font-size: 32px;
+    color: #303030;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.about-us-text p {
+    line-height: 1.86;
+    font-size: 17px;
+    font-weight: 400;
+    color: #686868;
+    margin-bottom:20px;
+}
+
+.about-us-text ul li span {
+    width:45px;
+    height: 45px;
+    border-radius: 50%;
+    border: solid 1px rgb(200, 196, 196);
+    text-align: center;
+    margin-right: 5px;
+}
+
+.about-us-text ul li span i {
+    font-size: 22px;
+    color: #8e7754;
+    line-height: 2;
+}
+
+.about-us-text ul li {
+    font-size: 17px;
+    font-weight: 400;
+    color: #686868;
+    margin-bottom: 20px;
+}
+
+.our-sweet-text {
+    width: 50%;
+    float: left;
+    margin-top: 50px;    
+    margin-right: 50px;    
+    padding: 30px;
+}
+
+.our-sweet-image {
+    width: 40%;
+    float: left;
+}
+
+.our-sweet-text h2 {
+    font-size: 32px;
+    color: #303030;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.our-sweet-text p {
+    line-height: 1.86;
+    font-size: 17px;
+    font-weight: 400;
+    color: #686868;
+    margin-bottom:20px;
+}
+
+
+.center-baking h3 {
+     font-size: 30px;
+     font-weight: 400;
+     text-align: center;
+    color: rgb(48, 48, 48);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.center-baking p {
+    line-height: 1.86;
+    font-size: 15px;
+    font-weight: 400;
+    color: #888;
+    text-align: center; 
+}
+
+.sec-menu {
+    float: left;
+    width: 33%;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.sec-menu h4 {
+    font-size: 22px;
+    color: rgb(48, 48, 48);
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.sec-menu p {
+    line-height: 1.86;
+    color: rgb(104, 104, 104);
+    font-weight: 400;
+    font-size: 15px;
+    padding: 0 10px;
+}
+
